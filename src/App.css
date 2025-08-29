@@ -1,0 +1,100 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+#main-container {
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2%;
+    font-weight: bold;
+}
+
+#container {
+    background-color: #C9A8CC;
+    height: 70%;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2%;
+    border-radius: 5%;
+    box-shadow: 10px 10px 10px black;
+}
+
+#display {
+    background-color: #185AA4;
+    height: 35%;
+    width: 48%;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border: 3px solid white;
+}
+
+#warning {
+    background-color: gray;
+    height: 35%;
+    width: 48%;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border: 3px solid white;
+}
+
+#danger {
+    background-color: #FE5100;
+    height: 35%;
+    width: 48%;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border: 3px solid white;
+}
+
+
+
+#divButton {
+    background-color: #C9A8CC;
+    border-radius: 10px;
+    height: 40%;
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+
+}
+
+button {
+
+    background-color: #A05990;
+    height: 45%;
+    width: 26%;
+    border: none;
+    border: 3px solid white;
+    border-radius: 50%;
+    font-size: 70px;
+    color: white;
+    text-align: center;
+}
+
+button:hover {
+    background-color: #C9A8CC;
+}
